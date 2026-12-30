@@ -93,3 +93,25 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Acknowledgments
 
 - Code adapted from [ComfyUI_LayerStyle](https://github.com/chflame163/ComfyUI_LayerStyle) by chflame163 
+
+## Citation
+
+If you use this repository in your work, please cite it using the BibTeX below or the [citation metadata](CITATION.cff). Please also cite any third-party work you use.
+
+Repository maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
+
+<details>
+<summary>📚 <i>BibTeX</i></summary>
+
+```bibtex
+@misc{aydogan2025gpt4oyellowtintcleaner,
+  author       = {Gökay Aydoğan},
+  title        = {{Yellow Tint Cleaner}},
+  year         = {2025},
+  howpublished = {\url{https://github.com/gokayfem/gpt4o-yellow-tint-cleaner}},
+  note         = {GitHub repository, fal.ai},
+  url          = {https://github.com/gokayfem/gpt4o-yellow-tint-cleaner}
+}
+```
+
+</details>
